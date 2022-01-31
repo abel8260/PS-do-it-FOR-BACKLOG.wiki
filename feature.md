@@ -1,0 +1,2 @@
+- falha consertada; ou
+- fnciionalidade   nova ou velha;         
